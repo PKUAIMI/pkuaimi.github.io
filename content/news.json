@@ -10,11 +10,11 @@
     ],
     "en": {
       "title": "AAAI 2027 Accepts Yujie Liu’s Paper on Motion Artifact Correction in Oral CBCT",
-      "bodyHtml": "<p>Yujie Liu and her collaborators developed TCGSB, a method that uses tooth contours to guide a Schrödinger bridge model in correcting motion artifacts in oral cone-beam CT while preserving dental anatomy.</p><p>The paper, <a href=\"/publications/#publication-tcgsb-aaai-2027\">“TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT,”</a> was accepted to the 41st AAAI Conference on Artificial Intelligence. Congratulations to Yujie and her co-authors!</p>"
+      "bodyHtml": "<p>Yujie Liu, Haijun Yu, and their collaborators propose TCGSB to correct artifacts caused by patient motion during oral cone-beam CT (CBCT) scans. The method identifies tooth regions and boundaries from the motion-corrupted slice and an initial restoration, then uses these cues to adjust the strength of the correction at each location. An image-to-image Schrödinger bridge refines the result, suppressing residual artifacts while preserving fine details of the dental pulp and root canals.</p><p>The 41st AAAI Conference on Artificial Intelligence (AAAI 2027) has accepted their paper, “<a href=\"/publications/#publication-tcgsb-aaai-2027\">TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT</a>.” Congratulations to all the authors!</p>"
     },
     "zh": {
       "title": "喜讯！刘雨洁的口腔 CBCT 运动伪影校正研究获 AAAI 2027 录用",
-      "bodyHtml": "<p>刘雨洁与合作者提出了 TCGSB 方法，以牙齿轮廓引导薛定谔桥模型，在校正口腔锥形束 CT（CBCT）运动伪影的同时保留牙齿的解剖结构。</p><p>论文<a href=\"/publications/#publication-tcgsb-aaai-2027\">《TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT》</a>获第 41 届 AAAI 人工智能会议录用。祝贺雨洁及全体合作者！</p>"
+      "bodyHtml": "<p>刘雨洁、余海军与合作者提出了 TCGSB，用于校正患者在口腔锥形束 CT（CBCT）扫描中移动造成的伪影。该方法结合受运动影响的切片和初步修复图像，识别牙齿区域及其边界，据此调整不同位置的校正幅度。随后，图像到图像的薛定谔桥进一步抑制残余伪影，保留牙髓和细小根管的解剖细节。</p><p>这项工作获第 41 届 AAAI 人工智能会议（AAAI 2027）录用，论文题为《<a href=\"/publications/#publication-tcgsb-aaai-2027\">TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT</a>》。祝贺全体作者！</p>"
     }
   },
   {
