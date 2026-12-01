@@ -1,5 +1,11 @@
 [
   {
+    "id": "publication-tcgsb-aaai-2027",
+    "year": 2027,
+    "section": "AIMI",
+    "html": "<p><strong>Yujie Liu</strong><sup>†</sup>, <strong>Haijun Yu</strong><sup>†</sup>, Kexian Xie, <strong>Yikuang Yuluo</strong>, <strong>Ao Wang</strong>, <strong>Shuangyang Zhong</strong>, <strong>Zihao Wang</strong>, Fenglin Liu, <strong>Yixing Huang</strong>. TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT. <em>41st AAAI Conference on Artificial Intelligence (AAAI 2027)</em>. <sup>†</sup>Co-first authors.</p>"
+  },
+  {
     "id": "publication-tilted-detector-tiling-tim",
     "year": 2026,
     "section": "AIMI",

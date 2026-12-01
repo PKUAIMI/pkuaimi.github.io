@@ -1,5 +1,23 @@
 [
   {
+    "id": "news-tcgsb-aaai-2027",
+    "date": "2026-12-01",
+    "dateKind": "published",
+    "images": [
+      {
+        "url": "/assets/aaai-logo.png"
+      }
+    ],
+    "en": {
+      "title": "AAAI 2027 Accepts Yujie Liu and Haijun Yu’s Paper on Motion Artifact Correction in Oral CBCT",
+      "bodyHtml": "<p><strong>Yujie Liu and Haijun Yu are co-first authors</strong> of TCGSB. Their team uses tooth contours to guide a Schrödinger bridge model that corrects motion artifacts in oral cone-beam CT while preserving dental anatomy.</p><p>The paper, <a href=\"/publications/#publication-tcgsb-aaai-2027\">“TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT,”</a> was accepted to the 41st AAAI Conference on Artificial Intelligence. Congratulations to Yujie, Haijun, and all their co-authors!</p>"
+    },
+    "zh": {
+      "title": "喜讯！刘雨洁、余海军的口腔 CBCT 运动伪影校正研究获 AAAI 2027 录用",
+      "bodyHtml": "<p><strong>刘雨洁与余海军为论文共同第一作者。</strong>他们与合作者提出 TCGSB 方法，以牙齿轮廓引导薛定谔桥模型，在校正口腔锥形束 CT（CBCT）运动伪影的同时保留牙齿的解剖结构。</p><p>论文<a href=\"/publications/#publication-tcgsb-aaai-2027\">《TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT》</a>获第 41 届 AAAI 人工智能会议录用。祝贺雨洁、海军和全体合作者！</p>"
+    }
+  },
+  {
     "id": "news-tilted-detector-tiling-tim-acceptance",
     "images": [
       {
